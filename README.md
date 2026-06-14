@@ -1,4 +1,4 @@
-# 👋 Heritiertuyisenge
+## 👋 Heritiertuyisenge
 
 > **Full-Stack Problem Solver | Software Developer | IoT Engineer | DevOps Specialist**
 
@@ -6,8 +6,9 @@
 
 ## 🚀 About Me
 
-I'm a passionate and experienced software developer with a proven track record of designing, building, and deploying scalable, robust applications. With expertise spanning **full-stack development**, **IoT solutions**, and **DevOps infrastructure**, I excel at solving complex technical challenges and delivering production-grade solutions.
+I'm a passionate and experienced software developer with a proven track record of designing, building, and deploying scalable, robust applications. With expertise spanning **full-stack development**, **IoT systems**, and **DevOps infrastructure**, I create solutions that make an impact.
 
+**Key Highlights:**
 - 💡 **Problem Solver**: Architecting elegant solutions to intricate technical problems
 - 🔧 **Full-Stack Developer**: Building end-to-end applications with modern technologies
 - 🌐 **IoT Engineer**: Designing connected systems and embedded solutions
@@ -112,10 +113,8 @@ I'm a passionate and experienced software developer with a proven track record o
 
 ## 🔗 Connect With Me
 
-- 📧 Email: [Contact me for opportunities]
-- 💼 LinkedIn: [Your LinkedIn Profile]
-- 🌐 Portfolio: [Your Portfolio Website]
-- 🐙 GitHub: [@heritiertuyisenge520-source](https://github.com/heritiertuyisenge520-source)
+- 📱 **Phone**: 0787581077
+- 🐙 **GitHub**: [@heritiertuyisenge520-source](https://github.com/heritiertuyisenge520-source)
 
 ---
 
@@ -150,10 +149,10 @@ I'm always excited to:
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+- 🔭 I'm currently working on ...
+- 🌱 I'm currently learning ...
+- 👯 I'm looking to collaborate on ...
+- 🤔 I'm looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
